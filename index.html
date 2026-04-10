@@ -103,13 +103,13 @@
         <div class="collapse navbar-collapse" id="nav">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
+              <a class="nav-link" href="#hero">Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#gallery">Gallery</a>
+              <a class="nav-link" href="gallery.html">Gallery</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#booking">Booking</a>
+              <a class="nav-link" href="booking.html">Booking</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#reviews">Reviews</a>
@@ -160,6 +160,9 @@
         <span class="badge bg-warning text-dark">Fast</span>
         <span class="badge bg-primary">Fun</span>
       </div>
+         <center>   <a href="booking.html" class="btn btn-danger mt-3">
+🏁 Book Your Ride
+</a> </center>
     </section>
 
    
@@ -177,54 +180,15 @@
         <div class="col-md-4"><img src="img5.png" /></div>
         <div class="col-md-4"><img src="img6.png" /></div>
       </div>
+      
+
     </section>
 
-    <!-- BOOKING -->
-    <section id="booking" class="container my-5">
-      <div class="section-box">
-        <h2>Book Your Ride</h2>
-        <p id="selectedTrack" class="fw-bold text-success"></p>
 
-        <form onsubmit="return bookRide();">
-          <input
-            type="text"
-            id="name"
-            class="form-control mb-3"
-            placeholder="Full Name"
-          />
-          <input
-            type="number"
-            id="age"
-            class="form-control mb-3"
-            placeholder="Age"
-          />
 
-          <select id="experience" class="form-select mb-3">
-            <option>Beginner</option>
-            <option>Intermediate</option>
-            <option>Pro</option>
-          </select>
 
-          <select id="kart" class="form-select mb-3">
-            <option>Electric</option>
-            <option>Petrol</option>
-            <option>Double Seater</option>
-          </select>
-
-          <div class="form-check">
-            <input class="form-check-input" type="checkbox" id="agree" />
-            <label class="form-check-label">Agree to safety rules</label>
-          </div>
-
-          <button class="btn btn-danger mt-3 w-100">Confirm Booking</button>
-        </form>
-
-        <p id="output" class="mt-3 fw-bold"></p>
-      </div>
-    </section>
-
-  <!-- REVIEWS -->
-   <section class="reviews">
+  <!-- REVIEWS  -->
+   <section id ="reviews"class="reviews">
 <section class="container my-5">
 <div class="section-box">
 
